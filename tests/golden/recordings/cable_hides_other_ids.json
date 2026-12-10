@@ -1,0 +1,543 @@
+{
+ "lights": [
+  [
+   "ironclaw",
+   "IRONCLAW RGB WIRELESS",
+   "Mouse \u00b7 USB",
+   "IRONCLAW RGB WIRELESS (wired)"
+  ],
+  [
+   "k100air-wl",
+   "K100 RGB AIR",
+   "Keyboard \u00b7 Wireless",
+   "K100 RGB AIR (Slipstream wireless)"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080236",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090212",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000a0212",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0212",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "mouse",
+     "op": "open"
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "000801030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008010200e803",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080d0022",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080d0001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008060012000000ffffffffffff202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "ironclaw",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [],
+   "raised": "no such light",
+   "step": [
+    "set_color",
+    "ironclaw-wl",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0008050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0008050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000801030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    },
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b01030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b010200e703",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0d0022",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b06009d0100001200ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b07002000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b070000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0700ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b07002000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b070000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000b0700ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "k100air-wl",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  }
+ ]
+}

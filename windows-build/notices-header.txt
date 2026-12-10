@@ -1,0 +1,55 @@
+THIRD-PARTY NOTICES FOR LEANRGBCONTROL
+======================================
+
+LeanRGBControl itself is under the MIT licence; see LICENSE.txt. This folder
+also holds the following components, each under its own licence. Their licence
+texts follow this header, as copied from the build.
+
+  Component                  Version   Licence
+  pystray                    0.19.5    GNU Lesser General Public License, version 3
+  six                        1.17.0    MIT
+  Pillow                     13.0.0    MIT-CMU (with the licences of the libraries it bundles)
+  hidapi (Python wrapper)    0.15.0    BSD-style (chosen of the licences it offers)
+  hidapi (C library)         0.15.0    BSD-style (chosen of the licences it offers)
+  Python                     3.13      Python Software Foundation License, and others
+  Tcl/Tk                     8.6       Tcl/Tk licence (in Python's licence text)
+  PyInstaller bootloader     6.22.3    GPL 2.0 or later with the bootloader exception
+
+pystray
+  pystray is used under the GNU Lesser General Public License, version 3
+  (LGPLv3). Its files are in _internal\pystray as plain .py files, not compiled
+  into the programs. You may replace them with a modified version of pystray;
+  LeanRGBControl then uses yours. Its source is at
+  https://github.com/moses-palmer/pystray . The LGPLv3 text (COPYING.LGPL) and
+  the GPLv3 text it refers to (COPYING) follow below.
+
+hidapi
+  The hid module is used under its BSD-style licence, one of the licences its
+  authors offer. The wrapper's notice and the notice of the C library compiled
+  into it follow below.
+
+Pillow
+  Pillow's licence text follows below, with the licences of the libraries it
+  bundles. Three of them ask for these sentences:
+  Portions of this software are copyright © 2026
+  The FreeType Project (https://freetype.org).  All rights reserved.
+  This software is based in part on the work of the Independent JPEG Group.
+  This product includes software developed by the University of California,
+  Berkeley (the LZW code of the TIFF library).
+
+Python and Tcl/Tk
+  The Python runtime in _internal is under the Python Software Foundation
+  License; its licence text, which also holds the Tcl and Tk licences and the
+  conditions for Microsoft's runtime files, follows below whole. So does the
+  section "Licenses and Acknowledgements for Incorporated Software" of the same
+  Python version's documentation, for the code built into the Python runtime.
+
+PyInstaller
+  Both programs start through PyInstaller's bootloader. It is under the GNU
+  General Public License, version 2 or later, with the PyInstaller bootloader
+  exception, which allows it in programs under any licence. PyInstaller's
+  start-up scripts, which are inside both programs, are under the Apache
+  License, version 2.0. PyInstaller's licence file, which holds both texts,
+  follows below.
+
+This header is a summary, not legal advice; the licence texts below decide.

@@ -1,0 +1,244 @@
+{
+ "lights": [
+  [
+   "lt100",
+   "iCUE LT100 Smart Lighting Tower",
+   "Controller \u00b7 1 channel",
+   "iCUE LT100 Smart Lighting Tower"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "op": "open"
+    },
+    {
+     "dev": "lt100",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032007f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032011010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "003200003202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232007f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232011010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "003200323202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408007f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408011010101010101010",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "003200640802",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "lt100",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "poke",
+    "lt100",
+    "fail_writes"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    }
+   ],
+   "raised": "HID write failed: sim write error",
+   "step": [
+    "keepalive",
+    "lt100"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    }
+   ],
+   "raised": "HID write failed: sim write error",
+   "step": [
+    "set_color",
+    "lt100",
+    [
+     0,
+     77,
+     255
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "00380001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "close"
+    }
+   ],
+   "raised": "HID write failed: sim write error",
+   "step": [
+    "release",
+    "lt100"
+   ]
+  }
+ ]
+}

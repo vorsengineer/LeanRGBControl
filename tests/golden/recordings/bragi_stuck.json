@@ -1,0 +1,234 @@
+{
+ "lights": [
+  [
+   "k100air",
+   "K100 RGB AIR",
+   "Keyboard \u00b7 USB",
+   "K100 RGB AIR (wired)"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050101",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050102",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000801030002",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    }
+   ],
+   "raised": "K100 RGB AIR (wired): could not enter software mode",
+   "step": [
+    "set_color",
+    "k100air",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "hex": "000812",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    },
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050101",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050102",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000801030002",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    }
+   ],
+   "raised": "K100 RGB AIR (wired): could not enter software mode",
+   "step": [
+    "keepalive",
+    "k100air"
+   ]
+  }
+ ]
+}

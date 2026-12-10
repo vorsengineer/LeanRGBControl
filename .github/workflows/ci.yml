@@ -1,0 +1,37 @@
+# Runs the whole test suite on every push to main and on every pull request.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      # The code, without keeping the job's token in the checkout.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The same Python that releases are built with.
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13.17"
+          architecture: x64
+      # The test packages, each refused unless its SHA-256 matches requirements-ci.txt.
+      - name: Install the test packages
+        shell: pwsh
+        run: |
+          python -m pip install --require-hashes --no-deps -r requirements-ci.txt
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      # The tests never reach a device, the registry or the network.
+      - name: Run the tests
+        shell: pwsh
+        run: |
+          python -m pytest tests
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

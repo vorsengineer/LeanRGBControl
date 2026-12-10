@@ -1,0 +1,499 @@
+{
+ "lights": [
+  [
+   "k100air",
+   "K100 RGB AIR",
+   "Keyboard \u00b7 USB",
+   "K100 RGB AIR (wired)"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050101",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050102",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000801030002",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008010200e703",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080d0022",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000806009d0100001200ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "k100air",
+    [
+     255,
+     255,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 1
+    },
+    {
+     "dev": "kb",
+     "hex": "00080213",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 2000
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 1
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 2000
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 1
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050101",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 2000
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 1
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050102",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 2000
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 1
+    },
+    {
+     "dev": "kb",
+     "hex": "000801030001",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 2000
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 1
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 2000
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "store_effect",
+    "k100air",
+    "static",
+    [
+     255,
+     255,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050101",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050102",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000801030001",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "release",
+    "k100air"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "kb",
+     "op": "open"
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050101",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008050102",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000801030002",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080203",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "0008010200e703",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080501",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "00080d0022",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "hex": "000806009d0100001200ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff",
+     "len": 1025,
+     "op": "write"
+    },
+    {
+     "dev": "kb",
+     "op": "read",
+     "size": 1024,
+     "timeout": 500
+    },
+    {
+     "dev": "kb",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "k100air",
+    [
+     255,
+     255,
+     0
+    ]
+   ]
+  }
+ ]
+}

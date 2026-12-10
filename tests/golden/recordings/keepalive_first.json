@@ -1,0 +1,138 @@
+{
+ "lights": [
+  [
+   "k100air",
+   "K100 RGB AIR",
+   "Keyboard \u00b7 USB",
+   "K100 RGB AIR (wired)"
+  ],
+  [
+   "ironclaw",
+   "IRONCLAW RGB WIRELESS",
+   "Mouse \u00b7 USB",
+   "IRONCLAW RGB WIRELESS (wired)"
+  ],
+  [
+   "mm800",
+   "MM800 RGB POLARIS",
+   "Mousepad \u00b7 USB",
+   "MM800 RGB POLARIS"
+  ],
+  [
+   "lnp",
+   "Lighting Node PRO",
+   "Controller \u00b7 2 channels",
+   "Lighting Node PRO"
+  ],
+  [
+   "lt100",
+   "iCUE LT100 Smart Lighting Tower",
+   "Controller \u00b7 1 channel",
+   "iCUE LT100 Smart Lighting Tower"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080236",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "k100air"
+   ]
+  },
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "ironclaw"
+   ]
+  },
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "mm800"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "op": "open"
+    },
+    {
+     "dev": "lnp",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "lnp"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "op": "open"
+    },
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "lt100"
+   ]
+  }
+ ]
+}

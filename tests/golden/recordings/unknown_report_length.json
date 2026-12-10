@@ -1,0 +1,680 @@
+{
+ "lights": [
+  [
+   "ironclaw",
+   "IRONCLAW RGB WIRELESS",
+   "Mouse \u00b7 USB",
+   "IRONCLAW RGB WIRELESS (wired)"
+  ],
+  [
+   "mm800",
+   "MM800 RGB POLARIS",
+   "Mousepad \u00b7 USB",
+   "MM800 RGB POLARIS"
+  ],
+  [
+   "lnp",
+   "Lighting Node PRO",
+   "Controller \u00b7 2 channels",
+   "Lighting Node PRO"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "mouse",
+     "op": "open"
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "000801030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008010200e803",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080d0022",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080d0001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008060012000000ffffffffffff202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "ironclaw",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "pad",
+     "op": "open"
+    },
+    {
+     "dev": "pad",
+     "hex": "000705020001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "read",
+     "size": 17,
+     "timeout": 50
+    },
+    {
+     "dev": "pad",
+     "hex": "00070402",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "read",
+     "size": 17,
+     "timeout": 50
+    },
+    {
+     "dev": "pad",
+     "hex": "0007221400ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "read",
+     "size": 17,
+     "timeout": 50
+    },
+    {
+     "dev": "pad",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "mm800",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "op": "open"
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200003200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032000032012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200003202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200323200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032003232012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200323202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200641400ffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032006414012020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200641402",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003401",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201003200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032010032012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201003202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201323200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032013232012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201323202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201641400ffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032016414012020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201641402",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "lnp",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "mouse",
+     "op": "open"
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "000801030001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "release",
+    "ironclaw"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "pad",
+     "op": "open"
+    },
+    {
+     "dev": "pad",
+     "hex": "000705010001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "read",
+     "size": 17,
+     "timeout": 50
+    },
+    {
+     "dev": "pad",
+     "hex": "00070401",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "read",
+     "size": 17,
+     "timeout": 50
+    },
+    {
+     "dev": "pad",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "release",
+    "mm800"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "hex": "00380001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "release",
+    "lnp"
+   ]
+  }
+ ]
+}

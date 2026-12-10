@@ -1,0 +1,70 @@
+{
+ "lights": [
+  [
+   "mm800",
+   "MM800 RGB POLARIS",
+   "Mousepad \u00b7 USB",
+   "MM800 RGB POLARIS"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "pad",
+     "op": "open"
+    },
+    {
+     "dev": "pad",
+     "hex": "000705020001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "close"
+    }
+   ],
+   "raised": "HID write failed: sim write error",
+   "step": [
+    "set_color",
+    "mm800",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "pad",
+     "op": "open"
+    },
+    {
+     "dev": "pad",
+     "hex": "000705010001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "pad",
+     "op": "close"
+    }
+   ],
+   "raised": "HID write failed: sim write error",
+   "step": [
+    "release",
+    "mm800"
+   ]
+  }
+ ]
+}

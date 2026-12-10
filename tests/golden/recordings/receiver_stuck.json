@@ -1,0 +1,346 @@
+{
+ "lights": [
+  [
+   "k100air-wl",
+   "K100 RGB AIR",
+   "Keyboard \u00b7 Wireless",
+   "K100 RGB AIR (Slipstream wireless)"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080236",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090212",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0008050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0008050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000801030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    },
+    {
+     "dev": "receiver",
+     "op": "open"
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0009050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0009050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000901030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0009010200e703",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090d0022",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000906009d0100001200ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000907002000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0009070000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090700ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "000907002000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "0009070000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "hex": "00090700ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff2000ff20",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "receiver",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "receiver",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "k100air-wl",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  }
+ ]
+}

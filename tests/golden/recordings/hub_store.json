@@ -1,0 +1,1260 @@
+{
+ "lights": [
+  [
+   "lnp",
+   "Lighting Node PRO",
+   "Controller \u00b7 2 channels",
+   "Lighting Node PRO"
+  ],
+  [
+   "lt100",
+   "iCUE LT100 Smart Lighting Tower",
+   "Controller \u00b7 1 channel",
+   "iCUE LT100 Smart Lighting Tower"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "op": "open"
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200003200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032000032012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200003202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200323200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032003232012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200323202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200641400ffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032006414012020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200641402",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003401",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201003200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032010032012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201003202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201323200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032013232012020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201323202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201641400ffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032016414012020202020202020202020202020202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201641402",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "lnp",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "op": "open"
+    },
+    {
+     "dev": "lt100",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032007f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032011010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "003200003202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232007f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232011010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "003200323202",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408007f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408011010101010101010",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "003200640802",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "lt100",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "hex": "0037",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "0035000078040101000000ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "00390064",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "003701",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "003401",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "0035010078040101000000ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "00390164",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lnp",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    }
+   ],
+   "raised": null,
+   "step": [
+    "store",
+    "lnp",
+    [
+     0,
+     255,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "0037",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lt100",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lt100",
+     "hex": "00380001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lt100",
+     "hex": "003500006c000101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lt100",
+     "hex": "00390064",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    },
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 200
+    }
+   ],
+   "raised": null,
+   "step": [
+    "store_rainbow",
+    "lt100"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "lnp"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "lt100"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032000032",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032000032014d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200003202ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032003232",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032003232014d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200323202ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032006414",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032006414014d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003200641402ffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003401",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032010032",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032010032014d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201003202ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032013232",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032013232014d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201323202ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032016414",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0032016414014d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "003201641402ffffffffffffffffffffffffffffffffffffffff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "lnp",
+    [
+     0,
+     77,
+     255
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "00380002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0034",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032012626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032000032027f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232012626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032003232027f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408012626262626262626",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0032006408027f7f7f7f7f7f7f7f",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "hex": "0033ff",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "lt100",
+    [
+     0,
+     77,
+     255
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lnp",
+     "hex": "00380001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "hex": "00380101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lnp",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lnp",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "release",
+    "lnp"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "lt100",
+     "hex": "00380001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "lt100",
+     "op": "read",
+     "size": 17,
+     "timeout": 100
+    },
+    {
+     "dev": "lt100",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "release",
+    "lt100"
+   ]
+  }
+ ]
+}

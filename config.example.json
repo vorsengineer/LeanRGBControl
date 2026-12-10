@@ -1,0 +1,20 @@
+{
+  "color": "004DFF",
+  "sync": true,
+  "brightness": 100,
+  "mode": "colour",
+  "devices": {},
+  "presets": {
+    "Work blue": "004DFF",
+    "Night red": "FF2000",
+    "Warm white": "FFB070",
+    "Purple": "8A2BE2"
+  },
+  "active_preset": "Work blue",
+  "lighting_node_pro_leds": [
+    120,
+    120
+  ],
+  "lt100_leds": 108,
+  "lt100_brightness": 0.5
+}

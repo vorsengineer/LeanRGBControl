@@ -1,0 +1,12 @@
+{
+ "lights": [],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  }
+ ]
+}

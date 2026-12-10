@@ -1,0 +1,214 @@
+{
+ "lights": [
+  [
+   "ironclaw",
+   "IRONCLAW RGB WIRELESS",
+   "Mouse \u00b7 USB",
+   "IRONCLAW RGB WIRELESS (wired)"
+  ]
+ ],
+ "steps": [
+  {
+   "io": [],
+   "raised": null,
+   "step": [
+    "detect"
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "mouse",
+     "op": "open"
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050101",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008050102",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "000801030002",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008010200e803",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080501",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080d0022",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080d0001",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "0008060012000000ffffffffffff202020202020",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "set_color",
+    "ironclaw",
+    [
+     255,
+     32,
+     0
+    ]
+   ]
+  },
+  {
+   "io": [
+    {
+     "dev": "mouse",
+     "op": "open"
+    },
+    {
+     "dev": "mouse",
+     "hex": "000812",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "hex": "00080203",
+     "len": 65,
+     "op": "write"
+    },
+    {
+     "dev": "mouse",
+     "op": "read",
+     "size": 64,
+     "timeout": 500
+    },
+    {
+     "dev": "mouse",
+     "op": "close"
+    }
+   ],
+   "raised": null,
+   "step": [
+    "keepalive",
+    "ironclaw"
+   ]
+  }
+ ]
+}
